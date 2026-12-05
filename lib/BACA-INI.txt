@@ -1,0 +1,10 @@
+Taruh file driver MySQL di folder ini:
+
+    mysql-connector-j-8.4.0.jar   (atau versi 8.x lain)
+
+Unduh dari: https://dev.mysql.com/downloads/connector/j/
+  -> pilih "Platform Independent", unduh zip, ekstrak, ambil file .jar-nya.
+
+Setelah file .jar ada di folder ini, VS Code otomatis memakainya.
+Kalau belum terbaca: Ctrl+Shift+P -> "Java: Clean Java Language Server Workspace" -> Restart and delete.
+Lalu jalankan Main.java lagi.
