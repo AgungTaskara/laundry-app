@@ -19,5 +19,5 @@ public interface Crudable<T> {
     void hapus(T data) throws SQLException, LaundryException;
 
     /** Cari berdasarkan kata kunci; kata kunci kosong = tampilkan semua. */
-    List<T> cari(String kataKunci) throws SQLException;
+    List<T> cari(String kataKunci) throws SQLException; 
 }
